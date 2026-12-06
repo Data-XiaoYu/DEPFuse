@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Training outputs
+checkpoints/
+runs/
+*.log
+
+# Data (only the four sample pairs are shipped)
+data/
+train_data/
+test_data/**/*.jpg
+test_data/**/*.bmp
+
+# Local research assets (never publish)
+ComparativeImage/
+总素材库/
+AAAI/
+*.docx
+*.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
